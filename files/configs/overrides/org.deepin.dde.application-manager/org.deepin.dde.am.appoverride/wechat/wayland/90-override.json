@@ -1,0 +1,10 @@
+{
+    "magic": "dsg.config.override",
+    "version": "1.0",
+    "contents": {
+        "Exec": {
+            "value": "env -u QT_IM_MODULE !AM_FULL!",
+            "permissions": "readwrite"
+        }
+    }
+}
